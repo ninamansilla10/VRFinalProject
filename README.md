@@ -9,3 +9,4 @@ https://polyhaven.com/a/wooden_picnic_table
 https://assetstore.unity.com/packages/3d/props/low-poly-interior-props-pack-3digitalis-400108
 https://assetstore.unity.com/packages/3d/props/customizable-frames-gallery-oil-paintings-368242
 https://assetstore.unity.com/packages/3d/characters/customizable-lights-and-candles-104628
+https://assetstore.unity.com/packages/3d/props/poly-christmas-346304

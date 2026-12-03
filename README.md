@@ -6,3 +6,4 @@ https://polyhaven.com/a/red_brick
 https://polyhaven.com/a/lacquered_cherry_wood
 https://assetstore.unity.com/packages/3d/environments/coffee-shop-environment-217600
 https://polyhaven.com/a/wooden_picnic_table
+https://assetstore.unity.com/packages/3d/props/low-poly-interior-props-pack-3digitalis-400108
